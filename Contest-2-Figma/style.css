@@ -1,0 +1,208 @@
+/* RESET + BASE STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* HEADER */
+header {
+  width: 100%;
+  background-color: #ffb300;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1rem;
+  color: black;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 900px;
+  width: 90%;
+  margin-top: 50px;
+  gap: 30px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 0.9rem;
+  color: #cccccc;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.hero-img img {
+  width: 280px;
+  border-radius: 8px;
+}
+
+.btn {
+  background-color: #ffb300;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  color: black;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffca2c;
+}
+
+/* CONTACT SECTION */
+.contact {
+  width: 90%;
+  max-width: 900px;
+  margin-top: 50px;
+}
+
+.contact h2 {
+  color: #ffb300;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact input {
+  padding: 12px;
+  border-radius: 25px;
+  border: 2px solid #FCAF02;
+  background: black;
+  color: #FCAF02;
+  outline: none;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.contact .btn {
+  align-self: center;
+  margin-top: 10px;
+}
+
+/* TABLE SECTION */
+.table-section {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  border: 1px solid #ffb300;
+  padding: 12px;
+  /* color: #FCAF02; */
+}
+
+th {
+  color: #ffb300;
+}
+
+.footer-row {
+  background-color: #ffb300;
+  color: black;
+  font-weight: 600;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 850px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img img {
+    width: 70%;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 1.4rem;
+  }
+
+  .contact h2 {
+    font-size: 1.2rem;
+  }
+
+  .btn {
+    padding: 8px 20px;
+  }
+}
